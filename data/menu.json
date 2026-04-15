@@ -1,0 +1,260 @@
+{
+  "currency": "CAD",
+  "categories": [
+    { "id": "appetizers", "name": "Appetizers", "order": 1 },
+    { "id": "soups", "name": "Soups", "order": 2 },
+    { "id": "chicken", "name": "Chicken", "order": 3 },
+    { "id": "beef", "name": "Beef", "order": 4 },
+    { "id": "pork", "name": "Pork", "order": 5 },
+    { "id": "seafood", "name": "Seafood", "order": 6 },
+    { "id": "vegetables", "name": "Vegetables & Tofu", "order": 7 },
+    { "id": "noodles", "name": "Chow Mein & Noodles", "order": 8 },
+    { "id": "rice", "name": "Fried Rice", "order": 9 },
+    { "id": "combos", "name": "Combos & Dinner Specials", "order": 10 }
+  ],
+  "items": [
+    {
+      "id": "app-spring-rolls",
+      "name": "Spring Rolls (4)",
+      "description": "Crispy vegetable spring rolls served with plum sauce.",
+      "price": 7.95,
+      "category": "appetizers",
+      "tags": [],
+      "available": true
+    },
+    {
+      "id": "app-dry-garlic-ribs",
+      "name": "Dry Garlic Ribs",
+      "description": "Wok-tossed pork ribs with toasted garlic and a hint of five spice.",
+      "price": 16.95,
+      "category": "appetizers",
+      "tags": ["popular"],
+      "available": true
+    },
+    {
+      "id": "app-salt-pepper-squid",
+      "name": "Salt & Pepper Squid",
+      "description": "Lightly battered squid tossed with chili, garlic and cracked pepper.",
+      "price": 17.95,
+      "category": "appetizers",
+      "tags": ["popular", "spicy"],
+      "available": true
+    },
+    {
+      "id": "app-pineapple-chicken-balls",
+      "name": "Pineapple Chicken Balls",
+      "description": "Golden battered chicken with house-made sweet and sour sauce.",
+      "price": 15.95,
+      "category": "appetizers",
+      "tags": ["popular"],
+      "available": true
+    },
+    {
+      "id": "app-wontons-fried",
+      "name": "Deep Fried Wontons (8)",
+      "description": "Crispy pork and shrimp wontons with sweet and sour dip.",
+      "price": 9.95,
+      "category": "appetizers",
+      "tags": [],
+      "available": true
+    },
+    {
+      "id": "soup-wor-wonton",
+      "name": "Wor Wonton Soup",
+      "description": "Chicken broth with pork wontons, BBQ pork, shrimp and fresh vegetables.",
+      "price": 13.95,
+      "category": "soups",
+      "tags": ["popular"],
+      "available": true
+    },
+    {
+      "id": "soup-hot-sour",
+      "name": "Hot & Sour Soup",
+      "description": "Traditional spicy and tangy broth with tofu, bamboo and egg ribbon.",
+      "price": 11.95,
+      "category": "soups",
+      "tags": ["spicy"],
+      "available": true
+    },
+    {
+      "id": "soup-egg-drop",
+      "name": "Egg Drop Soup",
+      "description": "Silky chicken broth with egg ribbons and green onion.",
+      "price": 9.95,
+      "category": "soups",
+      "tags": [],
+      "available": true
+    },
+    {
+      "id": "chicken-lemon",
+      "name": "Lemon Chicken",
+      "description": "Crispy chicken breast in a bright house-made lemon sauce.",
+      "price": 17.95,
+      "category": "chicken",
+      "tags": [],
+      "available": true
+    },
+    {
+      "id": "chicken-ginger-fried",
+      "name": "Ginger Fried Chicken",
+      "description": "Hand-battered chicken tossed in a sweet ginger glaze.",
+      "price": 17.95,
+      "category": "chicken",
+      "tags": [],
+      "available": true
+    },
+    {
+      "id": "chicken-kung-pao",
+      "name": "Kung Pao Chicken",
+      "description": "Stir-fried chicken with peanuts, chilies and crisp vegetables.",
+      "price": 17.95,
+      "category": "chicken",
+      "tags": ["spicy", "gf-available"],
+      "available": true
+    },
+    {
+      "id": "beef-ginger",
+      "name": "Ginger Beef",
+      "description": "Crispy beef strips in our signature sweet and spicy ginger sauce.",
+      "price": 19.95,
+      "category": "beef",
+      "tags": ["popular", "spicy"],
+      "available": true
+    },
+    {
+      "id": "beef-broccoli",
+      "name": "Beef & Broccoli",
+      "description": "Tender beef and fresh broccoli in a savory brown garlic sauce.",
+      "price": 18.95,
+      "category": "beef",
+      "tags": ["popular", "gf-available"],
+      "available": true
+    },
+    {
+      "id": "beef-mongolian",
+      "name": "Mongolian Beef",
+      "description": "Wok-seared beef with green onion in a rich soy glaze.",
+      "price": 18.95,
+      "category": "beef",
+      "tags": [],
+      "available": true
+    },
+    {
+      "id": "pork-sweet-sour",
+      "name": "Sweet & Sour Pork",
+      "description": "Battered pork with peppers, pineapple and sweet and sour sauce.",
+      "price": 17.95,
+      "category": "pork",
+      "tags": [],
+      "available": true
+    },
+    {
+      "id": "pork-bbq",
+      "name": "BBQ Pork",
+      "description": "Sliced char siu pork with house sauce.",
+      "price": 16.95,
+      "category": "pork",
+      "tags": [],
+      "available": true
+    },
+    {
+      "id": "seafood-honey-garlic-shrimp",
+      "name": "Honey Garlic Shrimp",
+      "description": "Crispy shrimp tossed in a golden honey garlic glaze.",
+      "price": 21.95,
+      "category": "seafood",
+      "tags": [],
+      "available": true
+    },
+    {
+      "id": "seafood-shrimp-broccoli",
+      "name": "Shrimp & Broccoli",
+      "description": "Wok-fired shrimp and fresh broccoli in a light white sauce.",
+      "price": 20.95,
+      "category": "seafood",
+      "tags": ["gf-available"],
+      "available": true
+    },
+    {
+      "id": "veg-mixed-vegetables",
+      "name": "Mixed Vegetables",
+      "description": "Seasonal vegetables stir-fried with garlic and a light sauce.",
+      "price": 14.95,
+      "category": "vegetables",
+      "tags": ["gf-available"],
+      "available": true
+    },
+    {
+      "id": "veg-mapo-tofu",
+      "name": "Mapo Tofu",
+      "description": "Silken tofu in a bold chili bean sauce with ground pork.",
+      "price": 15.95,
+      "category": "vegetables",
+      "tags": ["spicy"],
+      "available": true
+    },
+    {
+      "id": "noodles-house-chow-mein",
+      "name": "House Special Chow Mein",
+      "description": "Soft noodles with BBQ pork, chicken, shrimp and mixed vegetables.",
+      "price": 17.95,
+      "category": "noodles",
+      "tags": [],
+      "available": true
+    },
+    {
+      "id": "noodles-beef-chow-fun",
+      "name": "Beef Chow Fun",
+      "description": "Wide rice noodles wok-tossed with beef and bean sprouts.",
+      "price": 17.95,
+      "category": "noodles",
+      "tags": [],
+      "available": true
+    },
+    {
+      "id": "noodles-singapore",
+      "name": "Singapore Noodles",
+      "description": "Curried rice vermicelli with shrimp, BBQ pork and vegetables.",
+      "price": 17.95,
+      "category": "noodles",
+      "tags": ["spicy"],
+      "available": true
+    },
+    {
+      "id": "rice-house-fried-rice",
+      "name": "House Special Fried Rice",
+      "description": "Wok-fired jasmine rice with BBQ pork, chicken, shrimp and egg.",
+      "price": 15.95,
+      "category": "rice",
+      "tags": [],
+      "available": true
+    },
+    {
+      "id": "rice-yangzhou",
+      "name": "Yangzhou Fried Rice",
+      "description": "Classic Cantonese fried rice with shrimp, BBQ pork and peas.",
+      "price": 15.95,
+      "category": "rice",
+      "tags": [],
+      "available": true
+    },
+    {
+      "id": "combo-dinner-two",
+      "name": "Dinner for Two",
+      "description": "Choose three entrees with egg rolls, wor wonton soup and fried rice.",
+      "price": 49.95,
+      "category": "combos",
+      "tags": ["popular"],
+      "available": true
+    },
+    {
+      "id": "combo-dinner-four",
+      "name": "Dinner for Four",
+      "description": "Five entrees with egg rolls, wor wonton soup and fried rice. Feeds a crowd.",
+      "price": 94.95,
+      "category": "combos",
+      "tags": [],
+      "available": true
+    }
+  ]
+}
